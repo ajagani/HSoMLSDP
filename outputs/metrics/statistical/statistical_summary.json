@@ -1,0 +1,22 @@
+{
+  "friedman": {
+    "statistic": 25.164835164835193,
+    "p_value": 0.005041667316420339,
+    "reject_null": true
+  },
+  "cd_diagram_data": {
+    "CatBoost": 4.75,
+    "DNN": 8.083333333333334,
+    "EHSO_LFGOA": 5.833333333333333,
+    "HSoMLSDP_GFGOA_ABC_XGB": 4.166666666666667,
+    "HSoMLSDP_LFGOA_ABC_XGB": 4.666666666666667,
+    "LightGBM": 7.416666666666667,
+    "RandomForest": 4.5,
+    "SVM": 8.583333333333334,
+    "Standalone_ABC_XGB": 5.75,
+    "Standalone_GOA_XGB": 5.416666666666667,
+    "XGBoost": 6.833333333333333
+  },
+  "cd_value": 4.358546604087192,
+  "cd_plot_path": "/home/arijit/HSoMLSDP-Hybrid-Swarm-Optimized-Machine-Learning-Framework-for-software-defect-prediction/outputs/metrics/statistical/cd_diagram.png"
+}

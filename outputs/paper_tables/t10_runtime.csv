@@ -1,0 +1,12 @@
+Method,Mean per fold (s),Total (s)
+EHSO_LFGOA,138.8,16660
+HSoMLSDP_LFGOA_ABC_XGB,4.9,588
+HSoMLSDP_GFGOA_ABC_XGB,4.3,515
+Standalone_ABC_XGB,3.1,371
+Standalone_GOA_XGB,2.7,320
+DNN,1.1,136
+SVM,0.3,35
+RandomForest,0.2,20
+XGBoost,0.2,19
+CatBoost,0.1,14
+LightGBM,0.0,3

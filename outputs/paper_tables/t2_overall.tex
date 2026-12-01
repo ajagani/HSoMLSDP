@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Overall performance, averaged over datasets (defect class).}
+\label{tab:t2_overall}
+\begin{tabular}{lcccccccc}
+\toprule
+Method & Acc & Prec & Rec & F1 & MCC & AUC & G-Mean & Rank \\
+\midrule
+EGSO-LFGOA (proposed) & 0.774 & 0.340 & 0.532 & 0.384 & 0.268 & 0.760 & 0.603 & 6.33 \\
+EGSO-GFGOA & 0.777 & 0.361 & 0.522 & 0.385 & 0.272 & 0.762 & 0.596 & 7.00 \\
+HSoMLSDP-LFGOA (XGB) & 0.784 & 0.348 & 0.531 & 0.390 & 0.279 & 0.774 & 0.584 & 4.96 \\
+HSoMLSDP-GFGOA (XGB) & 0.782 & 0.336 & 0.537 & 0.389 & 0.277 & 0.774 & 0.576 & 4.54 \\
+ABC (XGB) & 0.772 & 0.336 & 0.549 & 0.387 & 0.264 & 0.772 & 0.568 & 6.17 \\
+GOA (XGB) & 0.781 & 0.326 & 0.530 & 0.378 & 0.265 & 0.774 & 0.572 & 5.92 \\
+Random Forest & 0.770 & 0.334 & 0.556 & 0.393 & 0.275 & 0.765 & 0.591 & 4.83 \\
+XGBoost & 0.770 & 0.339 & 0.518 & 0.375 & 0.259 & 0.755 & 0.569 & 7.33 \\
+LightGBM & 0.760 & 0.316 & 0.536 & 0.370 & 0.250 & 0.754 & 0.573 & 8.08 \\
+CatBoost & 0.776 & 0.343 & 0.549 & 0.391 & 0.280 & 0.764 & 0.591 & 5.00 \\
+SVM & 0.748 & 0.298 & 0.540 & 0.358 & 0.230 & 0.743 & 0.578 & 9.17 \\
+DNN & 0.744 & 0.305 & 0.548 & 0.366 & 0.241 & 0.731 & 0.567 & 8.67 \\
+\bottomrule
+\end{tabular}
+\end{table}

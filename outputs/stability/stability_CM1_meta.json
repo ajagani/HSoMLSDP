@@ -1,0 +1,15 @@
+{
+  "dataset": "CM1",
+  "n_runs": 30,
+  "fold": 0,
+  "folds": 5,
+  "n_particles": 15,
+  "max_iter": 15,
+  "multi_objective": false,
+  "anti_gravity_scale": 1.0,
+  "egso_variant": "LFGOA",
+  "imbalance_strategy": "smote",
+  "n_jobs": 5,
+  "output_dir": null,
+  "scratch_dir": "outputs_supp"
+}

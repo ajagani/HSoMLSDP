@@ -1,0 +1,20 @@
+{
+  "base_path": "../MDP",
+  "datasets": {
+    "CM1": { "file": "CM1.csv", "target": "Defective", "instances": 505, "features": 40 },
+    "KC1": { "file": "KC1.csv", "target": "Defective", "instances": 2107, "features": 21 },
+    "KC3": { "file": "KC3.csv", "target": "Defective", "instances": 458, "features": 40 },
+    "KC4": { "file": "KC4.csv", "target": "Defective", "instances": 125, "features": 40 },
+    "JM1": { "file": "JM1.csv", "target": "label", "instances": 10878, "features": 21 },
+    "MC1": { "file": "MC1.csv", "target": "Defective", "instances": 9466, "features": 39 },
+    "MC2": { "file": "MC2.csv", "target": "Defective", "instances": 161, "features": 40 },
+    "MW1": { "file": "MW1.csv", "target": "Defective", "instances": 403, "features": 40 },
+    "PC1": { "file": "PC1.csv", "target": "Defective", "instances": 1107, "features": 40 },
+    "PC2": { "file": "PC2.csv", "target": "Defective", "instances": 5589, "features": 40 },
+    "PC3": { "file": "PC3.csv", "target": "Defective", "instances": 1563, "features": 40 },
+    "PC4": { "file": "PC4.csv", "target": "Defective", "instances": 1458, "features": 40 },
+    "PC5": { "file": "PC5.csv", "target": "Defective", "instances": 17186, "features": 39 },
+    "ANT": { "file": "ant-1.7.csv", "target": null, "instances": 0, "features": 0 },
+    "CAMEL": { "file": "camel-1.6.csv", "target": null, "instances": 0, "features": 0 }
+  }
+}

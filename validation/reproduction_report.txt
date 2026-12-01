@@ -1,0 +1,26 @@
+REPRODUCTION OF LOGGED RESULTS BY RE-RUNNING THE CODE (seed 42, run_campaign.sh settings, pinned versions)
+
+1) Baselines re-run on KC4, CM1, MW1 (5 folds each)
+                        exact_folds  folds
+model                                     
+CatBoost                         15     15
+DNN                              15     15
+HSoMLSDP_GFGOA_ABC_XGB            2     15
+HSoMLSDP_LFGOA_ABC_XGB            2     15
+LightGBM                         15     15
+RandomForest                     15     15
+SVM                              15     15
+Standalone_ABC_XGB                5     15
+Standalone_GOA_XGB                4     15
+XGBoost                          15     15
+Non-swarm baselines reproduce bit-exactly. Swarm baselines (dagger) differ because the campaign used the committed code that passed the test fold as fitness data; the current code uses the inner validation split.
+
+2) EGSO-LFGOA (20 particles x 20 iterations) re-run on KC4, all folds
+ fold  f1_defect  f1_logged      mcc  mcc_logged  auc_roc  auc_logged  n_sel  n_sel_logged  exact
+    0   0.814815   0.814815 0.602464    0.602464 0.812500    0.812500      4           4.0   True
+    1   0.740741   0.740741 0.430331    0.430331 0.739583    0.739583      4           4.0   True
+    2   0.695652   0.695652 0.418121    0.418121 0.704861    0.704861      1           1.0   True
+    3   0.827586   0.827586 0.641689    0.641689 0.888889    0.888889      3           3.0   True
+    4   0.740741   0.740741 0.397276    0.397276 0.761364    0.761364      3           3.0   True
+
+3) Lean ablation (10x10) re-run on CM1, KC1: per-dataset F1 identical to outputs/ablation/ablation_results.csv (see validation_report.txt).

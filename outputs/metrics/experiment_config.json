@@ -1,0 +1,24 @@
+{
+  "random_state": 42,
+  "n_particles": 20,
+  "max_iter": 20,
+  "n_runs": 2,
+  "n_folds": 5,
+  "Cmax": 1.0,
+  "Cmin": 1e-05,
+  "gr": 0.9,
+  "gr_ag_init": 0.5,
+  "theta_levy": 1.5,
+  "lambda_interp": 0.15,
+  "imbalance_strategy": "smote",
+  "fitness_weights": [
+    0.4,
+    0.3,
+    0.2,
+    0.1
+  ],
+  "multi_objective_fitness": false,
+  "use_sinusoidal_c": false,
+  "benchmark_max_iter": 200,
+  "benchmark_dim": 30
+}
